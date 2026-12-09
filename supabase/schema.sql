@@ -87,6 +87,17 @@ create trigger on_auth_user_created
   for each row execute function public.handle_new_user();
 
 
+-- FUNGSI: hapus akun milik user yang sedang login
+-- profiles, tasks, dan notifications ikut terhapus (on delete cascade).
+create or replace function public.hapus_akun()
+returns void
+language sql
+security definer set search_path = public
+as $$
+  delete from auth.users where id = auth.uid();
+$$;
+
+
 -- TRIGGER: update kolom updated_at pada tasks
 create or replace function public.set_updated_at()
 returns trigger

@@ -3,9 +3,11 @@
     <uses-permission android:name="android.permission.INTERNET"/>
     <!-- Android 13+ butuh izin runtime untuk menampilkan notifikasi -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <!-- Reminder deadline terjadwal (flutter_local_notifications) -->
+    <!-- Reminder deadline terjadwal (flutter_local_notifications).
+         Izinnya diminta ke pengguna lewat halaman "Alarm & pengingat".
+         USE_EXACT_ALARM sengaja tidak dipakai: Google Play hanya
+         mengizinkannya untuk aplikasi jam alarm dan kalender. -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
-    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-permission android:name="android.permission.VIBRATE"/>
 
