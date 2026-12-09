@@ -2,6 +2,8 @@
 
 Aplikasi manajemen deadline tugas kuliah yang "nge-roast" kamu kalau nunda tugas. Project mata kuliah PAPB.
 
+**Coba langsung di HP Android:** [Julidline di Google Play](https://play.google.com/store/apps/details?id=id.ac.itk.Julidline)
+
 Backend memakai Supabase (login, database tugas, profil, notifikasi) dan notifikasi pengingat di HP (flutter_local_notifications). Push dari Firebase (FCM) sudah ada kodenya, tinggal disambungkan ke project Firebase.
 
 ## Menjalankan
